@@ -1,4 +1,6 @@
 ### Simpex Wiki
 
-- [Introduction](Introduction)
-- [Getting Started](Getting-Started)
+<hr>
+
+#### - [Introduction](Home)
+#### - [Getting Started](Getting-Started)
