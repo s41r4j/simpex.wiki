@@ -37,7 +37,6 @@ Discover the collection of built-in methods that `simpex` provides. These method
 Discover how `simpex` seamlessly integrates with external APIs to enhance your regex pattern generation capabilities. Enhance your regex game by harnessing the power of AI-driven regex pattern generation through `simpex`'s API integration.
 
 
----
+<br>
 
-With the **Getting Started** section, you'll quickly become familiar with installing and using the `simpex` library.
 Happy regexing with `simpex`!
