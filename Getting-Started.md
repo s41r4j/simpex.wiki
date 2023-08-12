@@ -1,4 +1,4 @@
-# Getting Started with simpex Wiki
+# Getting Started w/ `simpex`
 
 Welcome to the `simpex` Wiki's **Getting Started** guide. This section is designed to help you quickly set up and start using the `simpex` library to simplify your regex experience in Python.
 
