@@ -1,5 +1,3 @@
-# Installation
-
 In this section, you will find step-by-step instructions to install the `simpex` library on your system. This process is straightforward and ensures that you have everything you need to get started with effortless regex pattern generation.
 
 
@@ -15,7 +13,3 @@ OR
 ```
 pip3 install simpex
 ``` 
-
-<hr>
-
-Goto: [Introduction](), [Getting Started](Getting-Started), [Usage](Usage)
