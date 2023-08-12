@@ -15,8 +15,8 @@ Let's dive into each subcategory:
 
 In this section, you will find step-by-step instructions to install the `simpex` library on your system. This process is straightforward and ensures that you have everything you need to get started with effortless regex pattern generation.
 
-Firstly, you need python3 installed. You can get the python3 installation instructions and files [here](https://www.python.org/downloads/).
-Secondly, install pip (if not already installed with python3) from [here](https://pip.pypa.io/en/stable/installation/).
+Firstly, you need python3 installed. You can get the python3 installation instructions and files [here](https://www.python.org/downloads/).  
+Secondly, read pip installation instructions (if not already installed with python3) from [here](https://pip.pypa.io/en/stable/installation/).
 
 Now in command line (windows) or terminal (linux/unix/mac), type the following command:
 ```
