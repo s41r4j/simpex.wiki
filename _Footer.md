@@ -1,1 +1,1 @@
-wiki index: [Introduction]() | [Getting Started](Getting-Started) | [Installation](Installation) | [Usage](Usage)
+wiki index: [Introduction](../wiki) | [Getting Started](Getting-Started) | [Installation](Installation) | [Usage](Usage)
