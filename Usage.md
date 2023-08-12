@@ -49,12 +49,16 @@ Custom method is used to generate regex patterns tailored to your dataset. This 
     - minimum: `3`
     - maximum: `100`
 - required data type: `list`
-- return type: `str`
+- return type: `str` (default) / `dict` (if, acu = True)
 - function: `<obj>.regex()`
 - parameters:
-    - `data_set`: dataset (required)
-    - `num`: numbered approach (optional)
-    - `acu`: accuracy (optional)
+    - `data_set`: dataset (_required_)
+    - `num`: numbered approach (_optional_)
+        - `True`: pattern will be created keeping number of characters in mind (_eg: phone number_)
+        - `False`: default approach (_eg: email_)
+    - `acu`: accuracy (_optional_)
+        - `True`: retruns `{'regex': <regex pattern>, 'accuracy': <accuracy>} `
+        - `False`: default option
 
 ```python
 from simpex.simpex import simpex  # importing
