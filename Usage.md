@@ -1,10 +1,10 @@
 The usage of `simpex` is divided into three main methods: **Custom Method**, **Built-in Method** and **API Method**. Each method offers a unique way to generate regex patterns based on your requirements.
 
-<br>
+<br><br>
 
 Before that lets see two ways of importing and creating object `simpex` module:
 
-### Large import - Little object 
+### 1)  Large import > Little object 
 > recommended
 
 #### Importing
@@ -20,7 +20,7 @@ email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
 
 <br>
 
-### Little import - Large object
+### 2)  Little import < Large object
 
 #### Importing
 ```python
@@ -33,19 +33,21 @@ import simpex
 email = simpex.simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
 ```
 
-<br><br>
+<br><br><br>
+
 
 Now let's explore these methods to find the approach that best suits your needs:
-
 
 ### Custom Method
 
 Custom method is used to generate regex patterns tailored to your dataset. This method is ideal when you have specific data and want to create a regex pattern that perfectly matches your input.
 
-- Sample dataset size:
+- sample dataset size:
     - minimum: `3`
     - maximum: `100`
+- required data type: `list`
 - return type: `str`
+- function: `<obj>.regex()`
 
 ```python
 from simpex.simpex import simpex
@@ -54,12 +56,39 @@ email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
 
 pattern = email.regex()
 ```
+> one liner: `pattern = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co']).regex()`
 
+
+<br>
 
 ### Built-in Method
 
-Discover the collection of built-in methods that `simpex` provides. These methods cover common regex patterns like emails, phone numbers, URLs, and more. Choose a built-in method that aligns with your needs and generate regex patterns effortlessly.
+Discover the collection of built-in methods that `simpex` provides. Choose a built-in pattern that aligns with your needs and generate regex patterns effortlessly.
 
+- available_patterns:
+    - `email`
+    - `phone`
+    - `url`
+    - `ipv4`
+    - `ipv6`
+    - `mac`
+    - `credit_card`
+- required data type: `str`
+- return type: `str`
+- function: `<obj>.pattern('<any one of available_patterns>')`
+
+
+```python
+from simpex.simpex import simpex
+
+email = simpex()
+
+pattern = email.pattern('email')
+```
+> one liner: `pattern = simpex().pattern('email')`
+
+
+<br>
 
 ### API Method
 
