@@ -51,15 +51,21 @@ Custom method is used to generate regex patterns tailored to your dataset. This 
 - required data type: `list`
 - return type: `str`
 - function: `<obj>.regex()`
+- parameters:
+    - `data_set`: dataset (required)
+    - `num`: numbered approach (optional)
+    - `acu`: accuracy (optional)
 
 ```python
 from simpex.simpex import simpex  # importing
 
 email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])  # creating simpex obj, with dataset
+# With all parameters, obj = simpex(<Dataset>, <True/False>, <True/False>)
 
 pattern = email.regex()  # generating regex pattern
 ```
-> oneliner: `pattern = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co']).regex()`
+> oneliner: `pattern = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co']).regex()`  
+
 
 
 <br>
@@ -79,7 +85,8 @@ Discover the collection of built-in methods that `simpex` provides. Choose a bui
 - required data type: `str`
 - return type: `str`
 - function: `<obj>.pattern('<any one of available_patterns>')`
-
+- parameters:
+    - `data_set`: dataset (required)
 
 ```python
 from simpex.simpex import simpex  # importing
@@ -107,7 +114,8 @@ Discover how `simpex` seamlessly integrates with external APIs to enhance your r
 | 4        | https://regex.ai                           | req. multiple data set | large text str | list        |
 
 - function: `<obj>.api(<api's number>)`
-
+- parameters:
+    - `data_set`: dataset (required)
 
 ```python
 from simpex.simpex import simpex  # importing
