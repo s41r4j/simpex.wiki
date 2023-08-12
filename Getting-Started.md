@@ -11,7 +11,9 @@ Welcome to the `simpex` Wiki's **Getting Started** guide. This section is design
 
 Let's dive into each subcategory:
 
-## Installation
+<br>
+
+# Installation
 
 In this section, you will find step-by-step instructions to install the `simpex` library on your system. This process is straightforward and ensures that you have everything you need to get started with effortless regex pattern generation.
 
@@ -27,19 +29,84 @@ OR
 pip3 install simpex
 ``` 
 
+<br><br>
+
+# Usage
+
+The usage of `simpex` is divided into three main methods: **Custom Method**, **Built-in Method** and **API Method**. Each method offers a unique way to generate regex patterns based on your requirements.
 
 <br>
 
-## Usage
+Before that lets see two ways of importing and creating object `simpex` module:
 
-The usage of `simpex` is divided into two main methods: **Custom Method** and **Built-in Methods**. Each method offers a unique way to generate regex patterns based on your requirements. Explore these methods to find the approach that best suits your needs:
+### Large import - Little object 
+> recommended
+
+#### Importing
+```python
+from simpex.simpex import simpex
+```
+
+#### Creating Object
+```python
+# creating an object named `email`
+email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
+```
+
+<br>
+
+### Little import - Large object
+
+#### Importing
+```python
+import simpex
+```
+
+#### Creating Object
+```python
+# creating an object named `email`
+email = simpex.simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
+```
+
+<br><br>
+
+Now let's explore these methods to find the approach that best suits your needs:
+
+
+### Custom Method
+
+Custom method is used to generate regex patterns tailored to your dataset. This method is ideal when you have specific data and want to create a regex pattern that perfectly matches your input.
+
+- Sample dataset size:
+    - minimum: `3`
+    - maximum: `100`
+- return type: `str`
+
+```python
+from simpex.simpex import simpex
+
+email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
+
+pattern = email.regex()
+```
+
+
+### Built-in Method
+
+Discover the collection of built-in methods that `simpex` provides. These methods cover common regex patterns like emails, phone numbers, URLs, and more. Choose a built-in method that aligns with your needs and generate regex patterns effortlessly.
+
+
+### API Method
+
+Discover how `simpex` seamlessly integrates with external APIs to enhance your regex pattern generation capabilities. Enhance your regex game by harnessing the power of AI-driven regex pattern generation through `simpex`'s API integration.
+
 
 
 
 
 #### Custom Method
 
-- Given a sample dataset with a minimum of 3 & maximun of 100 values, the custom method returns your desired regex pattern.
+
 
 ```python
 import simpex
@@ -82,19 +149,6 @@ For instance, using the `email` built-in method or the custom method will return
 
 
 
-### Custom Method
-
-Learn how to use the custom method to generate regex patterns tailored to your dataset. This method is ideal when you have specific data and want to create a regex pattern that perfectly matches your input.
-
-
-### Built-in Method
-
-Discover the collection of built-in methods that `simpex` provides. These methods cover common regex patterns like emails, phone numbers, URLs, and more. Choose a built-in method that aligns with your needs and generate regex patterns effortlessly.
-
-
-### API Method
-
-Discover how `simpex` seamlessly integrates with external APIs to enhance your regex pattern generation capabilities. Enhance your regex game by harnessing the power of AI-driven regex pattern generation through `simpex`'s API integration.
 
 
 <br>
