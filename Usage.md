@@ -59,7 +59,7 @@ email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
 
 pattern = email.regex()
 ```
-> one liner: `pattern = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co']).regex()`
+> oneliner: `pattern = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co']).regex()`
 
 
 <br>
@@ -88,7 +88,7 @@ email = simpex()
 
 pattern = email.pattern('email')
 ```
-> one liner: `pattern = simpex().pattern('email')`
+> oneliner: `pattern = simpex().pattern('email')`
 
 
 <br>
@@ -116,7 +116,7 @@ email = simpex('email regex pattern')
 
 pattern = email.api(1)
 ```
-> one liner: `pattern = simpex('email regex pattern').api(1)`
+> oneliner: `pattern = simpex('email regex pattern').api(1)`
 
 
 
