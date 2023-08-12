@@ -16,8 +16,7 @@ from simpex.simpex import simpex
 
 #### Creating Object
 ```python
-# creating an object named `email`
-email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
+obj = simpex()
 ```
 
 <br>
@@ -31,8 +30,7 @@ import simpex
 
 #### Creating Object
 ```python
-# creating an object named `email`
-email = simpex.simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
+obj = simpex.simpex()
 ```
 
 <br><br><br>
