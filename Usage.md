@@ -90,7 +90,7 @@ Discover the collection of built-in methods that `simpex` provides. Choose a bui
 - return type: `str`
 - function: `<obj>.pattern('<any one of available_patterns>')`
 - parameters:
-    - `data_set`: dataset (required)
+    - `data_set`: dataset (_required_)
 
 ```python
 from simpex.simpex import simpex  # importing
@@ -119,7 +119,7 @@ Discover how `simpex` seamlessly integrates with external APIs to enhance your r
 
 - function: `<obj>.api(<api's number>)`
 - parameters:
-    - `data_set`: dataset (required)
+    - `data_set`: dataset (_required_)
 
 ```python
 from simpex.simpex import simpex  # importing
