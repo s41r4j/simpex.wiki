@@ -12,7 +12,7 @@ Regular expressions (regex) are powerful tools for pattern matching and manipula
 
 ## What is simpex?
 
-At its core, `simpex` stands for **simple regex**. It's a Python library designed to simplify the process of working with regular expressions. Whether you're a beginner who's just dipping their toes into the world of regex or an experienced developer looking to save time, `simpex` has something for you.
+At its core, `simpex` stands for **simple regex**. It's a python library designed to simplify the process of working with regular expressions. Whether you're a beginner who's just dipping their toes into the world of regex or an experienced developer looking to save time, `simpex` has something for you.
 
 <br>
 
@@ -30,10 +30,5 @@ At its core, `simpex` stands for **simple regex**. It's a Python library designe
 Check out the [__Getting Started__](Getting-Started) page for detailed instructions on _installation_ and _usage_. Remember `simpex` is more than just a library – it's your regex companion that empowers you to tackle text data challenges effortlessly. Let's simplify regex together!
 
 Ready to embark on your regex journey? Let's get started with `simpex`!
-
-
-<br>
-
-Continue exploring the wiki to unlock the full potential of `simpex`. If you have any questions, encounter issues, or want to contribute, feel free to reach out to us in the [Contact](link_to_contact_section) section. 
 
 Happy regexing!
