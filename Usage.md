@@ -1,10 +1,12 @@
-The usage of `simpex` is divided into three main methods: **Custom Method**, **Built-in Method** and **API Method**. Each method offers a unique way to generate regex patterns based on your requirements.
+The usage of `simpex` is divided into three main methods: [**Custom Method**](#custom-method), [**Built-in Method**](#built-in-method) and [**API Method**](#api-method). Each method offers a unique way to generate regex patterns based on your requirements.
 
 <br><br>
 
-Before that lets see two ways of importing and creating object `simpex` module:
+## Importing & Creating Objects
 
-### 1)  Large import > Little object 
+Before that lets see two ways of importing and creating objects using `simpex` module:
+
+### Large import > Little object 
 > recommended
 
 #### Importing
@@ -20,7 +22,7 @@ email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
 
 <br>
 
-### 2)  Little import < Large object
+### Little import < Large object
 
 #### Importing
 ```python
@@ -35,6 +37,7 @@ email = simpex.simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
 
 <br><br><br>
 
+## Methods
 
 Now let's explore these methods to find the approach that best suits your needs:
 
@@ -94,51 +97,31 @@ pattern = email.pattern('email')
 
 Discover how `simpex` seamlessly integrates with external APIs to enhance your regex pattern generation capabilities. Enhance your regex game by harnessing the power of AI-driven regex pattern generation through `simpex`'s API integration.
 
+- available_patterns:
 
+| API no.  | Endpoint                                   | Description            | Input          | Return Type |
+| -------- | ------------------------------------------ | ---------------------- | -------------- | ----------- |
+| 1        | https://saasbase.dev/tools/regex-generator | english to regex (AI)  | english str    | str         |
+| 2        | https://www.autoregex.xyz                  | english to regex (AI)  | english str    | str         |
+| 3        | https://regex.murfasa.com                  | english to regex (AI)  | english str    | str         |
+| 4        | https://regex.ai                           | req. multiple data set | large text str | list        |
 
-
-
-#### Custom Method
-
+- function: `<obj>.api(<api's number>)`
 
 
 ```python
-import simpex
+from simpex.simpex import simpex
 
-data_set = ['example@gmail.com',
-            'test@yahoo.com',
-            'admin@proton.me']
+email = simpex('email regex pattern')
 
-pattern = simpex.regex(data_set)
+pattern = email.api(1)
 ```
-
-#### Built-in Method
-
-- Use built-in methods to obtain regex patterns. Check all available built-in methods in the [wiki](wiki_link).
-- Available Built-in Patterns: `email`, `phone`, `url`, `ipv4`, `ipv6`, `mac`, `credit_card`
-
-```python
-import simpex
-
-pattern = simpex.patterns('email')
-```
+> one liner: `pattern = simpex('email regex pattern').api(1)`
 
 
 
-### API Integration
 
-`simpex` integrates with external APIs to enhance regex pattern generation.
 
-| API  | Endpoint                                  | Required Data Type | Outputs         |
-| ---- | ----------------------------------------- | ------------------ | --------------- |
-| 0    | information (this only)                   | none / null        | info - str      |
-| 1    | [https://saasbase.dev/tools/regex-generator](https://saasbase.dev/tools/regex-generator) | english to regex (ai) - str | single - str   |
-| 2    | [https://www.autoregex.xyz](https://www.autoregex.xyz) | english to regex (ai) - str | single - str   |
-| 3    | [https://regex.murfasa.com](https://regex.murfasa.com) | english to regex (ai) - str | single - str   |
-| 4    | [https://regex.ai](https://regex.ai)       | multiple data set | multiple - list |
 
-### Example
-
-For instance, using the `email` built-in method or the custom method will return the following regex pattern: `^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z0-9]*`.
 
 
