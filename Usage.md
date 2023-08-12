@@ -1,5 +1,3 @@
-# Usage
-
 The usage of `simpex` is divided into three main methods: **Custom Method**, **Built-in Method** and **API Method**. Each method offers a unique way to generate regex patterns based on your requirements.
 
 <br>
