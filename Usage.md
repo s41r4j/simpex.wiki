@@ -109,7 +109,7 @@ pattern = obj.pattern('email')  # generating regex pattern
 
 Discover how `simpex` seamlessly integrates with external APIs to enhance your regex pattern generation capabilities. Enhance your regex game by harnessing the power of AI-driven regex pattern generation through `simpex`'s API integration.
 
-- available_patterns:
+- available_apis:
 
 | API no.  | Endpoint                                   | Description            | Input          | Return Type |
 | -------- | ------------------------------------------ | ---------------------- | -------------- | ----------- |
