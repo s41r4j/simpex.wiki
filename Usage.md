@@ -53,11 +53,11 @@ Custom method is used to generate regex patterns tailored to your dataset. This 
 - function: `<obj>.regex()`
 
 ```python
-from simpex.simpex import simpex
+from simpex.simpex import simpex  # importing
 
-email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])
+email = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co'])  # creating simpex obj, with dataset
 
-pattern = email.regex()
+pattern = email.regex()  # generating regex pattern
 ```
 > oneliner: `pattern = simpex(['test@mail.com', 'admin@email.com', 'example@mail.co']).regex()`
 
@@ -82,11 +82,11 @@ Discover the collection of built-in methods that `simpex` provides. Choose a bui
 
 
 ```python
-from simpex.simpex import simpex
+from simpex.simpex import simpex  # importing
 
-email = simpex()
+obj = simpex()  # creating simpex obj
 
-pattern = email.pattern('email')
+pattern = obj.pattern('email')  # generating regex pattern
 ```
 > oneliner: `pattern = simpex().pattern('email')`
 
@@ -110,11 +110,11 @@ Discover how `simpex` seamlessly integrates with external APIs to enhance your r
 
 
 ```python
-from simpex.simpex import simpex
+from simpex.simpex import simpex  # importing
 
-email = simpex('email regex pattern')
+email = simpex('email regex pattern')  # creating simpex obj, with data
 
-pattern = email.api(1)
+pattern = email.api(1)  # generating regex pattern
 ```
 > oneliner: `pattern = simpex('email regex pattern').api(1)`
 
