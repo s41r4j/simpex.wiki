@@ -35,6 +35,53 @@ pip3 install simpex
 The usage of `simpex` is divided into two main methods: **Custom Method** and **Built-in Methods**. Each method offers a unique way to generate regex patterns based on your requirements. Explore these methods to find the approach that best suits your needs:
 
 
+
+
+#### Custom Method
+
+- Given a sample dataset with a minimum of 3 & maximun of 100 values, the custom method returns your desired regex pattern.
+
+```python
+import simpex
+
+data_set = ['example@gmail.com',
+            'test@yahoo.com',
+            'admin@proton.me']
+
+pattern = simpex.regex(data_set)
+```
+
+#### Built-in Method
+
+- Use built-in methods to obtain regex patterns. Check all available built-in methods in the [wiki](wiki_link).
+- Available Built-in Patterns: `email`, `phone`, `url`, `ipv4`, `ipv6`, `mac`, `credit_card`
+
+```python
+import simpex
+
+pattern = simpex.patterns('email')
+```
+
+
+
+### API Integration
+
+`simpex` integrates with external APIs to enhance regex pattern generation.
+
+| API  | Endpoint                                  | Required Data Type | Outputs         |
+| ---- | ----------------------------------------- | ------------------ | --------------- |
+| 0    | information (this only)                   | none / null        | info - str      |
+| 1    | [https://saasbase.dev/tools/regex-generator](https://saasbase.dev/tools/regex-generator) | english to regex (ai) - str | single - str   |
+| 2    | [https://www.autoregex.xyz](https://www.autoregex.xyz) | english to regex (ai) - str | single - str   |
+| 3    | [https://regex.murfasa.com](https://regex.murfasa.com) | english to regex (ai) - str | single - str   |
+| 4    | [https://regex.ai](https://regex.ai)       | multiple data set | multiple - list |
+
+### Example
+
+For instance, using the `email` built-in method or the custom method will return the following regex pattern: `^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z0-9]*`.
+
+
+
 ### Custom Method
 
 Learn how to use the custom method to generate regex patterns tailored to your dataset. This method is ideal when you have specific data and want to create a regex pattern that perfectly matches your input.
