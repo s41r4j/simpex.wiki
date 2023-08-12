@@ -27,7 +27,7 @@ At its core, `simpex` stands for **simple regex**. It's a Python library designe
 
 ## How to Get Started
 
-Check out the [__Getting Started__](../Getting-Started) page for detailed instructions on _installation_ and _usage_. Remember `simpex` is more than just a library – it's your regex companion that empowers you to tackle text data challenges effortlessly. Let's simplify regex together!
+Check out the [__Getting Started__](Getting-Started) page for detailed instructions on _installation_ and _usage_. Remember `simpex` is more than just a library – it's your regex companion that empowers you to tackle text data challenges effortlessly. Let's simplify regex together!
 
 Ready to embark on your regex journey? Let's get started with `simpex`!
 
